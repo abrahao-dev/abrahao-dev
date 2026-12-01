@@ -1,12 +1,12 @@
-<!-- ═══════════════════════════════  HEADER  ═══════════════════════════════ -->
+<!-- ===============================  HEADER  =============================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6e4f,50:1a7431,100:0d2818&height=200&section=header&text=Matheus%20Abrah%C3%A3o&fontColor=e8fff3&fontSize=52&fontAlignY=38&desc=Shopify%20Developer%20%C2%B7%20Shopify%20Plus%20Expert&descAlignY=60&descSize=20&animation=fadeIn" alt="Matheus Abrahão" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6e4f,50:1a7431,100:0d2818&height=200&section=header&text=Matheus%20Abrah%C3%A3o&fontColor=e8fff3&fontSize=52&fontAlignY=38&desc=Shopify%20Developer%20%7C%20Liquid%20Themes%2C%20Integrations%20and%20AI%20Automation&descAlignY=60&descSize=16&animation=fadeIn" alt="Matheus Abrahão" />
 
 <div align="center">
 
 <!-- Typing animation -->
 <a href="https://www.linkedin.com/in/abrahao-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=720&lines=Shopify+%26+Shopify+Plus+Developer;CRO+%C2%B7+Speed+%C2%B7+Shopify+SEO;Liquid+%C2%B7+Klaviyo+%C2%B7+Integrations+%C2%B7+Migrations;%2B74%25+sales+for+a+NY+retailer;Remote+for+US+brands%2C+US+hours" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=780&lines=Shopify+Developer+and+Shopify+Specialist;Liquid+Themes+%7C+Integrations+%7C+AI+Automation;Remote+roles+and+contracts+%7C+USD+or+EUR" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,46 +23,44 @@
 
 </div>
 
-<!-- ═══════════════════════════════  ABOUT  ═══════════════════════════════ -->
+<!-- ===============================  ABOUT  =============================== -->
 
 ## `~/whoami`
 
 ```ts
 const matheus: ShopifyDeveloper = {
-  role:       "Shopify & Shopify Plus Developer",
-  focus:      ["CRO", "Speed", "Shopify SEO",
-               "Integrations", "Migrations"],
-  experience: "6+ years, 10+ countries",
-  result:     "+74% sales for a NY retailer",
-  merchant:   "$120K+ store built from scratch",
-  now:        "Scale Army (Remote, US hours)",
-  mindset:    "engineering measured in revenue",
+  role:       "Shopify Developer and Shopify Specialist",
+  focus:      ["Liquid themes", "Integrations",
+               "Catalog operations", "AI automation"],
+  experience: "6+ years on Shopify",
+  store:      "Martin, the store I founded and ran",
+  now:        "Available for remote roles and contracts",
+  mindset:    "technical work that holds up after launch",
 };
 ```
 
-I'm a **Shopify Developer and Shopify Plus expert**. For more than six years I've built, fixed and scaled Shopify stores for brands in **10+ countries**, usually as the **sole technical owner**, working remotely with US teams.
+I'm a **Shopify Developer and Shopify Specialist**. For more than six years I've built, fixed and maintained Shopify stores, usually as the technical owner of the theme, the catalog and the integrations around them, working remotely with international teams.
 
-I sit where engineering meets revenue. I write the Liquid, wire up the integrations and keep the catalog clean, but I measure the work in **sessions, conversion rate and sales**. I've also been the merchant: I scaled my own Shopify store from zero to **$120,000+ in gross sales**, owning development, paid traffic and operations end to end.
+I started as the merchant: I founded and ran **Martin**, a Shopify store that processed **roughly R$552,000** (about 1,959 orders and 299,000+ sessions), owning development, content and operations end to end. That is the public proof I can show. Client names and client performance metrics stay off this profile.
 
-<!-- ═══════════════════════════════  WHAT I DO  ═══════════════════════════════ -->
+<!-- ===============================  WHAT I DO  =============================== -->
 
 ## `~/what-i-do`
 
-| 🧩 | **Focus** | **Details** |
+|  | **Focus** | **Details** |
 |:---:|:---|:---|
-| 🎨 | **Shopify & Shopify Plus Development** | Custom themes, sections and blocks in Liquid, JavaScript, HTML and CSS (OS 2.0, metaobjects) |
-| 📈 | **CRO, Speed & Shopify SEO** | Conversion rate optimization, Core Web Vitals and technical SEO that move sessions and sales |
-| 🔗 | **Integrations** | Klaviyo, Bazaarvoice, Contentsquare, Tidio, GA4, Microsoft Clarity and custom API work |
-| 🚚 | **Migrations & Payments** | Platform migrations to Shopify, Shopify Payments rollouts, multi-location inventory |
-| 📦 | **Catalog & Operations** | Inventory and product data synced across 7+ sales channels with Python and Matrixify |
-| 📧 | **Klaviyo & Paid Traffic** | Email/SMS flows and segmentation, plus Google Ads and Meta Ads |
-| 🤖 | **AI for Commerce** | AI support agents, knowledge base curation and LLM-powered commerce tooling |
+| 🎨 | **Shopify theme development** | Custom themes, sections and blocks in Liquid, JavaScript, HTML and CSS (OS 2.0, metaobjects) |
+| ⚡ | **Speed and technical SEO** | Core Web Vitals, theme performance and technical SEO that keep a storefront maintainable |
+| 🔗 | **Integrations** | Klaviyo, GA4, Meta CAPI, Merchant Center and custom API work |
+| 🚚 | **Migrations and payments** | Platform migrations to Shopify, Shopify Payments rollouts, multi-location inventory |
+| 📦 | **Catalog and operations** | Inventory and product data workflows with Python and Matrixify |
+| 🤖 | **AI for commerce** | Automation scripts, agents and RAG tooling around catalog, fulfillment and support |
 
-<!-- ═══════════════════════════════  TECH STACK  ═══════════════════════════════ -->
+<!-- ===============================  TECH STACK  =============================== -->
 
 ## `~/tech-stack`
 
-**Commerce & Platform**
+**Commerce and platform**
 
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 ![Shopify Plus](https://img.shields.io/badge/Shopify_Plus-004C3F?style=for-the-badge&logo=shopify&logoColor=white)
@@ -70,7 +68,6 @@ I sit where engineering meets revenue. I write the Liquid, wire up the integrati
 ![Klaviyo](https://img.shields.io/badge/Klaviyo-000000?style=for-the-badge&logo=klaviyo&logoColor=white)
 ![Matrixify](https://img.shields.io/badge/Matrixify-2B3A67?style=for-the-badge&logoColor=white)
 ![Shopify CLI](https://img.shields.io/badge/Shopify_CLI-5E8E3E?style=for-the-badge&logo=shopify&logoColor=white)
-![Bazaarvoice](https://img.shields.io/badge/Bazaarvoice-2B2B2B?style=for-the-badge&logoColor=white)
 
 **Languages**
 
@@ -80,19 +77,17 @@ I sit where engineering meets revenue. I write the Liquid, wire up the integrati
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-**Frameworks & Runtime**
+**Frameworks and runtime**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-**Data & Cloud**
+**Data and cloud**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![GA4](https://img.shields.io/badge/Google_Analytics_4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
-![Microsoft Clarity](https://img.shields.io/badge/Microsoft_Clarity-0078D4?style=for-the-badge&logoColor=white)
 ![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
 ![Meta Ads](https://img.shields.io/badge/Meta_Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 
@@ -102,41 +97,41 @@ I sit where engineering meets revenue. I write the Liquid, wire up the integrati
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-<!-- ═══════════════════════════════  HIGHLIGHTS  ═══════════════════════════════ -->
+<!-- ===============================  HIGHLIGHTS  =============================== -->
 
 ## `~/highlights`
 
 <div align="center">
 
-| 📈 Client Sales | 🚀 Client Sessions | 💰 Own Store | 🌍 Reach |
+| 🛍 Own store | 🧩 Public themes | 🤖 Automation | 🏆 Award |
 |:---:|:---:|:---:|:---:|
-| **+74%** total sales | **+455%** sessions | **$120K+** gross sales | **10+** countries |
+| **R$552K** processed on Martin | **Liquid** OS 2.0 themes on GitHub | **Python + AI** agents and scripts | **Apple** Swift Student Challenge 2026 |
 
 </div>
 
-- 📈 Grew a **New York fashion retailer's** store by **+455% sessions, +114% orders and +74% total sales** through Shopify SEO, site speed, merchandising and integrations
-- 🏆 Scaled a store from scratch to **$120,000+ in gross sales** (~300K sessions, 1,900+ orders), owning development, paid traffic and operations
-- 💳 Led a **Shopify Plus** brand's migration of card processing to **Shopify Payments**
-- ⭐ Fixed a broken legacy reviews integration that was hiding ratings on **more than half** of the reviewed catalog
-- 🔄 Keep inventory and product data in sync across **7+ sales channels** with Python automation and Matrixify
-- 🏢 Founded [NEX Agency](https://nexagency.com.br), a Shopify agency serving clients in the US, Canada, Europe and Latin America
+- 🛍 Founded and ran [Martin](https://github.com/abrahao-dev/martina4shop-theme), a Shopify store with roughly **R$552,000** processed, **1,959 orders** and **299,000+ sessions**, owning development and operations end to end
+- 🎨 Public Shopify 2.0 theme work: [venna-shopify-theme](https://github.com/abrahao-dev/venna-shopify-theme) and the production theme behind Martin
+- 🔄 Built [martin-autofulfill](https://github.com/abrahao-dev/martin-autofulfill), a Shopify and Shopee fulfillment automation in Python
+- 🤖 Use [podium-app](https://github.com/abrahao-dev/podium-app) and [abrahao-labs-chatbot](https://github.com/abrahao-dev/abrahao-labs-chatbot) as public examples of AI agents and RAG tooling
+- 🏢 Founded [NEX Agency](https://nexagency.com.br), which also builds business websites
 - 🍎 Swift Student Challenge 2026 Winner (Apple) · B.S. in Software Engineering, Universidade São Francisco
 
-<!-- ═══════════════════════════════  FEATURED WORK  ═══════════════════════════════ -->
+<!-- ===============================  FEATURED WORK  =============================== -->
 
 ## `~/featured-work`
 
 | Project | What it is | Stack |
 |:---|:---|:---|
-| [**venna-shopify-theme**](https://github.com/abrahao-dev/venna-shopify-theme) | Shopify OS 2.0 theme with reusable sections, blocks and Shopify CLI workflow | Liquid · JS · CSS |
-| [**martina4shop-theme**](https://github.com/abrahao-dev/martina4shop-theme) | Production theme behind Martin4Shop, the store I scaled to $120K+ | Liquid · JS · CSS |
+| [**venna-shopify-theme**](https://github.com/abrahao-dev/venna-shopify-theme) | Shopify OS 2.0 theme with reusable sections, blocks and a Shopify CLI workflow | Liquid · JS · CSS |
+| [**martina4shop-theme**](https://github.com/abrahao-dev/martina4shop-theme) | Production theme behind Martin, the store I founded and ran | Liquid · JS · CSS |
 | [**martin-autofulfill**](https://github.com/abrahao-dev/martin-autofulfill) | Shopify order fulfillment automation across Shopify and Shopee: orders, addresses, tracking | Python · Streamlit · Playwright |
-| [**ehr-integration**](https://github.com/abrahao-dev/ehr-integration) | Internal tool that maps and submits data to multiple EHR systems, with API and architecture docs | TypeScript · Node.js |
 | [**podium-app**](https://github.com/abrahao-dev/podium-app) | Spatial canvas to orchestrate AI coding agents, the tooling I use to ship faster | Tauri · React · Rust |
 | [**abrahao-labs-chatbot**](https://github.com/abrahao-dev/abrahao-labs-chatbot) | RAG chatbot for marketing support, the same idea behind AI support agents for stores | Python · LangChain |
+| [**my-portfolio**](https://github.com/abrahao-dev/my-portfolio) | This website: [matheusabrahao.com.br](https://www.matheusabrahao.com.br) | Next.js · TypeScript · Tailwind |
 
-<!-- ═══════════════════════════════  GITHUB STATS  ═══════════════════════════════ -->
+<!-- ===============================  GITHUB STATS  =============================== -->
 
 ## `~/github-stats`
 
@@ -156,7 +151,7 @@ I sit where engineering meets revenue. I write the Liquid, wire up the integrati
 
 </div>
 
-<!-- ═══════════════════════════════  SNAKE  ═══════════════════════════════ -->
+<!-- ===============================  SNAKE  =============================== -->
 
 ## `~/contribution-snake`
 
@@ -170,35 +165,34 @@ I sit where engineering meets revenue. I write the Liquid, wire up the integrati
 
 </div>
 
-<!-- ═══════════════════════════════  HOW I WORK  ═══════════════════════════════ -->
+<!-- ===============================  HOW I WORK  =============================== -->
 
 ## `~/how-i-work`
 
 ```bash
 $ matheus --principles
-> Own the store end to end.
-> Ship for real outcomes:
-  conversion · revenue · retention.
-> Build code that survives
-  the next campaign.
-> Structure & accountability (EOS).
-> Async. Remote. US hours. On time.
+> Own the technical work end to end.
+> Ship themes, integrations and automations
+  that survive the next campaign.
+> Prefer async, documented, remote work.
+> Available for US and European hours.
+> On time.
 ```
 
-<!-- ═══════════════════════════════  CONNECT  ═══════════════════════════════ -->
+<!-- ===============================  CONNECT  =============================== -->
 
 ## `~/lets-connect`
 
-If you're **building on Shopify**, need a **faster, higher-converting store** or a **clean migration**, let's talk.
+If you are hiring a **Shopify Developer** or need **theme, integration or automation** work, let's talk.
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abrahao-dev)
-[![Upwork](https://img.shields.io/badge/Hire_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01864b8b7d6ba0fbc2)
+[![Website](https://img.shields.io/badge/Portfolio-0b6e4f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.matheusabrahao.com.br)
 [![Email](https://img.shields.io/badge/Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato.matheusabrahao@gmail.com)
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d2818,50:1a7431,100:0b6e4f&height=120&section=footer&text=turning%20traffic%20into%20revenue&fontColor=e8fff3&fontSize=16&fontAlignY=70" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d2818,50:1a7431,100:0b6e4f&height=120&section=footer&text=Liquid%20themes%2C%20integrations%20and%20AI%20automation&fontColor=e8fff3&fontSize=16&fontAlignY=70" alt="footer" />
 
 </div>
